@@ -1,0 +1,6 @@
+[
+  { "game": "GI", "server": "天空岛", "at": "2026-01-10T05:55:00+08:00", "result": "entered" },
+  { "game": "GI", "server": "天空岛", "at": "2026-01-10T06:00:00+08:00", "result": "maintenance" },
+  { "game": "GI", "server": "天空岛", "at": "2026-01-10T06:00:30+08:00", "result": "maintenance" },
+  { "game": "GI", "server": "天空岛", "at": "2026-01-10T10:32:00+08:00", "result": "entered" }
+]

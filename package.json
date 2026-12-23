@@ -1,0 +1,61 @@
+{
+  "name": "chatluna-plugin-mhy-status",
+  "version": "0.3.0",
+  "description": "米哈游国内官服状态订阅、检测与开停服通知",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "scripts",
+    "README.md"
+  ],
+  "keywords": [
+    "chatluna-plugin",
+    "mihoyo"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "cordis": {
+    "description": {
+      "zh": "米哈游国服监控、原神维护查询与订阅推送",
+      "en": "China server subscriptions and Genshin maintenance notices"
+    },
+    "service": {
+      "required": [
+        "koishi",
+        "chat",
+        "chatluna_config",
+        "permissions"
+      ]
+    }
+  },
+  "dependencies": {
+    "schemastery": "3.18.0"
+  },
+  "peerDependencies": {
+    "chatluna": "^2.0.0-alpha.0",
+    "cordis": "^4.0.0-rc.12"
+  },
+  "peerDependenciesMeta": {
+    "chatluna": {
+      "optional": true
+    },
+    "cordis": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "portable": "node scripts/portable.js",
+    "genshin": "node scripts/genshin.js",
+    "hsr": "node scripts/hsr.js",
+    "test": "node --test tests/*.test.js",
+    "test:v2": "node tests/cordis.mjs",
+    "replay": "node scripts/replay.js"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+*.tgz
+data/
+
+.mhy-status-backup-*/
+.env
+.env.*
+*.sqlite
